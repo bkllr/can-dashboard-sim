@@ -1,0 +1,44 @@
+# Build
+build/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+can_simulator/can_simulator
+dashboard/dashboard
+
+# Internal docs (Chinese requirements)
+要求.txt
+追加.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Qt
+*.pro.user
+*.qmlc
+*.jsc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Screenshots
+screenshot_*.png
+
+# CAN logs
+*.asc
+*.log
+
+# .qoder
+.qoder/
+
+# macOS
+.DS_Store
+
+# Core dumps
+core
